@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Finder 扩展必须运行在沙盒里 -->
+	<key>com.apple.security.app-sandbox</key>
+	<true/>
+	<!-- 允许在任意文件夹里新建文件 -->
+	<key>com.apple.security.temporary-exception.files.absolute-path.read-write</key>
+	<array>
+		<string>/</string>
+	</array>
+	<!-- 只读主 App 的设置 -->
+	<key>com.apple.security.temporary-exception.shared-preference.read-only</key>
+	<array>
+		<string>local.demo.rightly</string>
+	</array>
+</dict>
+</plist>
